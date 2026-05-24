@@ -5,7 +5,7 @@
 
 *Turning raw data into decisions. Automating what slows businesses down.*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](www.linkedin.com/in/mohd-aaseen-74b7b5255)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohd-aaseen-74b7b5255/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mohdaaseen_ch22b3_45@dtu.ac.in)
 [![GitHub](https://img.shields.io/badge/GitHub-aaseen555-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/aaseen555)
 
